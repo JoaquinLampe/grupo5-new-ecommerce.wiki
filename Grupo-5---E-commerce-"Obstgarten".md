@@ -25,6 +25,7 @@ Para lograr ello, se les da a los clientes ciertas facilidades, como por ejemplo
 2.  Retiro por mostrador: en un puesto determinado del mercado se pueden retirar los pedidos realizados online. No tiene costo adicional a la compra.
 
 **Forma de pago**
+
 Mercadodepago, Tarjeta de Crédito. No se permitirán compras en efectivo tampoco para las compras a retirar por mostrador, ya que si después no se retiran, no serán pagadas. Dado que el negocio se maneja con productos frescos, no podemos permitirnos tal contingencia negativa.
 
 Se garantizará la seguridad de las transacciones realizadas con Tarjeta de Crédito.
