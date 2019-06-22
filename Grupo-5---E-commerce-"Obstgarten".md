@@ -33,6 +33,7 @@ Se garantizará la seguridad de las transacciones realizadas con Tarjeta de Cré
 ### Desarrollo
 Por el momento se ha desarrollado: 
 - la visualización de las siguientes páginas: Home/ Perfil de usuario con foto/ Registro/ FAQ/ Formulario de Registro.
+Estas visualizaciones son aptas para teléfono y fueron desarrollados con mobile first, y para ordenadores.
 
 ### Por definir
 1. Catálogo de productos (A/B/M (altas bajas y modificaciones de productos). 
