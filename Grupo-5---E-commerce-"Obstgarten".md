@@ -16,11 +16,11 @@ Los clientes podrán comerciar:
 Para lograr ello, se les da a los clientes ciertas facilidades, como por ejemplo el estacionamiento gratuito, y a su vez se les otorga la posibilidad de conocer a los proveedores del mercado mismo - como observadores del proceso.
 
 ### Funcionalidades
-**La página tendrá dos tipos de usuarios: **
+**La página tendrá dos tipos de usuarios**
 1.  clientes minoristas. Aclaración: se busca que quede un registro histórico de operaciones por usuario en la cuenta de cada uno. 
 2.  proveedores (que tienen que ser a su vez expositores en el mercado los fines de semana). Aclaración: este tipo de usuario, podrá a su vez comprar productos, no solo ofrecer.
 
-**La página tendrá dos metodologías de entrega: **
+**La página tendrá dos metodologías de entrega**
 1.  Puerta a puerta: de la logística se encarga un outsourcing party - que es responsable por los pedidos. Por dicho motivo tiene un costo adicional.
 2.  Retiro por mostrador: en un puesto determinado del mercado se pueden retirar los pedidos realizados online. No tiene costo adicional a la compra.
 
