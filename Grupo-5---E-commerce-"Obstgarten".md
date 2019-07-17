@@ -29,13 +29,3 @@ Para lograr ello, se les da a los clientes ciertas facilidades, como por ejemplo
 Mercado Pago, Tarjeta de Crédito. No se permitirán compras en efectivo tampoco para las compras a retirar por mostrador, ya que si después no se retiran, no serán pagadas. Dado que el negocio se maneja con productos frescos, no podemos permitirnos tal contingencia negativa.
 
 Se garantizará la seguridad de las transacciones realizadas con Tarjeta de Crédito.
-
-### Desarrollo
-Por el momento se ha desarrollado: 
-- la visualización de las siguientes páginas: Home/ Perfil de usuario con foto/ Registro/ FAQ/ Formulario de Registro.
-Estas visualizaciones son aptas para teléfono y fueron desarrollados con mobile first, y para ordenadores.
-
-### Por definir
-1. Catálogo de productos (A/B/M (altas bajas y modificaciones de productos). 
-2. Hacer las validaciones en el Registro de los Usuarios (con metodología segura). 
-3. Hacer los formularios funcionales (para que retorne los campos validados). 
